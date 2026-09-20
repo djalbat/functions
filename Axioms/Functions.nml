@@ -1,0 +1,9 @@
+Variable f:𝖥𝗎𝗇𝖼𝗍𝗂𝗈𝗇 provisionally
+
+Axiom (Functions)
+  Suppose
+    [f] satisfies PreimageEmpty
+    [f] satisfies PreimageUnion
+    [f] satisfies PreimageIntersection
+  Then
+    f:𝖥𝗎𝗇𝖼𝗍𝗂𝗈𝗇

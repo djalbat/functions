@@ -1,0 +1,13 @@
+Variable f:𝖥𝗎𝗇𝖼𝗍𝗂𝗈𝗇 provisionally
+
+Variable 𝒜:𝖢𝗈𝗅𝗅𝖾𝖼𝗍𝗂𝗈𝗇
+Variable ℬ:𝖢𝗈𝗅𝗅𝖾𝖼𝗍𝗂𝗈𝗇
+
+Axiom [f] (PreimageEmpty)
+  f⁻¹(∅) = ∅
+
+Axiom [f] (PreimageUnion)
+  f⁻¹(𝒜 ∪ ℬ) = f⁻¹(𝒜) ∪ f⁻¹(ℬ)
+
+Axiom [f] (PreimageIntersection)
+  f⁻¹(𝒜 ∩ ℬ) = f⁻¹(𝒜) ∩ f⁻¹(ℬ)

@@ -1,0 +1,8 @@
+Theorem (EmptyFunctions)
+  𝘦:𝖥𝗎𝗇𝖼𝗍𝗂𝗈𝗇
+  Proof
+    [𝘦] satisfies PreimageEmpty by EmptyFunctionPreimageEmpty
+    [𝘦] satisfies PreimageUnion by EmptyFunctionPreimageUnion
+    [𝘦] satisfies PreimageIntersection by EmptyFunctionPreimageIntersection
+  Therefore
+    𝘦:𝖥𝗎𝗇𝖼𝗍𝗂𝗈𝗇 by Functions

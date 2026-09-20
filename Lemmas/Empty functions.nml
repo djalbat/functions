@@ -1,0 +1,27 @@
+Variable 𝒜:𝖢𝗈𝗅𝗅𝖾𝖼𝗍𝗂𝗈𝗇
+Variable ℬ:𝖢𝗈𝗅𝗅𝖾𝖼𝗍𝗂𝗈𝗇
+
+Lemma (EmptyFunctionPreimageEmpty)
+  𝘦⁻¹(∅) = ∅
+  Proof
+    𝘦⁻¹(∅) = ∅ by EmptyFunction
+
+Lemma (EmptyFunctionPreimageUnion)
+  𝘦⁻¹(𝒜 ∪ ℬ) = 𝘦⁻¹(𝒜) ∪ 𝘦⁻¹(ℬ)
+  Proof
+    𝘦⁻¹(𝒜 ∪ ℬ) = ∅ by EmptyFunction
+    𝘦⁻¹(𝒜) = ∅ by EmptyFunction
+    𝘦⁻¹(ℬ) = ∅ by EmptyFunction
+    ∅ ∪ ∅ = ∅ by UnionOfEmptyCollectionsIsEmpty
+  Therefore
+    𝘦⁻¹(𝒜 ∪ ℬ) = 𝘦⁻¹(𝒜) ∪ 𝘦⁻¹(ℬ)
+
+Lemma (EmptyFunctionPreimageIntersection)
+  𝘦⁻¹(𝒜 ∩ ℬ) = 𝘦⁻¹(𝒜) ∩ 𝘦⁻¹(ℬ)
+  Proof
+    𝘦⁻¹(𝒜 ∩ ℬ) = ∅ by EmptyFunction
+    𝘦⁻¹(𝒜) = ∅ by EmptyFunction
+    𝘦⁻¹(ℬ) = ∅ by EmptyFunction
+    ∅ ∩ ∅ = ∅ by IntersectionOfEmptyCollectionsIsEmpty
+  Therefore
+    𝘦⁻¹(𝒜 ∩ ℬ) = 𝘦⁻¹(𝒜) ∩ 𝘦⁻¹(ℬ)
