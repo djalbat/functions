@@ -1,7 +1,8 @@
 {
-  "version": "2.0.0",
+  "version": "0.0.0",
   "repository": "https://github.com/djalbat/functions",
   "dependencies": {
-    "topology": "1.0"
+    "topology": "0.0",
+    "inverses": "0.0"
   }
 }

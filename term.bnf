@@ -1,6 +1,6 @@
 
 
-                          term  ::=  argument ( <NO_WHITESPACE>"⁻¹")? <NO_WHITESPACE>"(" (argument) ")"  (3) 
+                          term  ::=  argument<NO_WHITESPACE>"(" (argument) ")"  (-25) 
 
                                   |  "𝘦"
 
