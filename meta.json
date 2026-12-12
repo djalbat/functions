@@ -3,6 +3,7 @@
   "repository": "https://github.com/djalbat/functions",
   "dependencies": {
     "topology": "0.0",
-    "inverses": "0.0"
+    "inverses": "0.0",
+    "collections": "0.0"
   }
 }

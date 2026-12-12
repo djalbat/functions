@@ -1,6 +1,6 @@
 
 
-                          term  ::=  argument<NO_WHITESPACE>"(" (argument) ")"  (-50) 
+                          term  ::=  argument<NO_WHITESPACE>"(" (argument) ")" - FUNCTIONS_COMPOSITION
 
                                   |  "𝘦"
 
